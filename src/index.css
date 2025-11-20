@@ -1,0 +1,152 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  line-height: 1.5;
+  color: #000;
+  background-color: #fff;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+nav {
+  margin-bottom: 30px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #000;
+}
+
+nav h1 {
+  font-size: 24px;
+  margin: 0 0 10px 0;
+  font-weight: bold;
+}
+
+nav h1 {
+  color: #000;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline;
+  margin-right: 20px;
+}
+
+nav a {
+  color: #cc6600;
+  text-decoration: underline;
+}
+
+nav a:visited {
+  color: #cc6600;
+}
+
+nav a:hover {
+  color: #994d00;
+}
+
+main {
+  margin-bottom: 40px;
+}
+
+article {
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 20px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+h3 {
+  font-size: 18px;
+  margin-top: 15px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+ul {
+  margin-left: 30px;
+  margin-bottom: 10px;
+}
+
+ol {
+  margin-left: 30px;
+  margin-bottom: 10px;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+a {
+  color: #cc6600;
+  text-decoration: underline;
+}
+
+a:visited {
+  color: #cc6600;
+}
+
+a:hover {
+  color: #994d00;
+}
+
+footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #000;
+  text-align: center;
+}
+
+footer a {
+  color: #cc6600;
+}
+
+footer a:visited {
+  color: #cc6600;
+}
+
+footer a:hover {
+  color: #994d00;
+}
+
+strong {
+  font-weight: bold;
+}
+
+em {
+  font-style: italic;
+}
+
+body.dark-mode {
+  background-color: #333;
+  color: #fff;
+}
+
+body.dark-mode nav {
+  border-bottom-color: #fff;
+}
+
+body.dark-mode nav h1 {
+  color: #fff;
+}
+
+body.dark-mode footer {
+  border-top-color: #fff;
+}
